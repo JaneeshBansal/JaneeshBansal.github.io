@@ -25,5 +25,5 @@ nav:
    link: "/skills/"
  - name: "CV"
    link: "/cv/"
- - name: "Beyond Research"
-   link: "/beyond-research/"
+ - name: "Updates"
+   link: "/updates/"
