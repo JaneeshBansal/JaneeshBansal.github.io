@@ -10,27 +10,65 @@ My PhD work sits at the intersection of statistics, simulation, and software —
 
 ### Quantitative & Statistical Modelling
 
-* Probabilistic modelling, Bayesian inference, hidden Markov models, and transition matrix methods.
-* ODE-based and stochastic simulation, with uncertainty quantification and sensitivity/scenario analysis.
-* Model back-testing, validation, and parameter estimation against empirical data.
-* Synthetic dataset generation and time series analysis.
-* Machine learning for surrogate modelling and training data generation.
+<div class="tags">
+  <span>Probabilistic modelling</span>
+  <span>Bayesian inference</span>
+  <span>Hidden Markov models</span>
+  <span>Transition matrix methods</span>
+  <span>ODEs</span>
+  <span>Stochastic simulation</span>
+  <span>Uncertainty quantification</span>
+  <span>Sensitivity & scenario analysis</span>
+  <span>Model validation & back-testing</span>
+  <span>Parameter estimation</span>
+  <span>Synthetic data generation</span>
+  <span>Time series analysis</span>
+  <span>ML surrogate modelling</span>
+</div>
 
 ### Software Engineering & Data Science
 
-* Modular, production-quality Python, R, and Bash for building analysis pipelines and reproducible research workflows.
-* Version control with Git, including teaching it to undergraduate and master's students.
-* HPC deployment — cluster scheduling and array jobs — for large-scale parameter sweeps.
-* Collaborative research workflows, and processing/validating large-scale, high-dimensional datasets.
+<div class="tags">
+  <span>Modular, production-quality Python</span>
+  <span>R</span>
+  <span>Bash</span>
+  <span>Reproducible pipelines</span>
+  <span>Git & version control</span>
+  <span>HPC (cluster scheduling, array jobs)</span>
+  <span>Large-scale parameter sweeps</span>
+  <span>High-dimensional datasets</span>
+  <span>Collaborative workflows</span>
+</div>
 
 ### Communication & Writing
 
-* Peer-reviewed publication and invited/award-winning talks (Best Talk, QMUL Third Year Symposium; invited speaker, LSHTM).
-* 200+ hours teaching technical material to diverse audiences.
-* Translating complex quantitative methods for non-technical stakeholders.
+<div class="tags">
+  <span>Peer-reviewed writing</span>
+  <span>Conference talks</span>
+  <span>Teaching programming & statistics</span>
+  <span>Explaining methods to non-technical audiences</span>
+</div>
 
 ### Tools
 
-Python, R, Bash, Git, Linux, HPC, Jupyter, LaTeX
+<div class="tags">
+  <span>Python</span>
+  <span>R</span>
+  <span>Bash</span>
+  <span>Git</span>
+  <span>Linux</span>
+  <span>HPC</span>
+  <span>Jupyter</span>
+  <span>LaTeX</span>
+</div>
+
+### Languages
+
+<div class="tags">
+  <span>English</span>
+  <span>Punjabi</span>
+  <span>Hindi</span>
+  <span>German</span>
+</div>
 
 See my [Research](/research/) and [CV](/cv/) pages for where these skills have been applied.

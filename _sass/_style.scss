@@ -179,3 +179,105 @@ hr {
     font-size: 0.9em;
     margin-top: 5px;
 }
+
+/*
+ * Layout helpers: spacing, tags, glance boxes, cards, timeline, fold-outs
+ */
+
+.content {
+    line-height: 1.6;
+}
+.content h2 {
+    margin-top: 40px;
+}
+.content h2:first-child,
+.content .profile-picture + h2 {
+    margin-top: 0;
+}
+.lead {
+    font-size: 1.1em;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 10px 0 20px 0;
+}
+.tags span {
+    background: #fbe9f0;
+    color: #7a0f3a;
+    border-radius: 999px;
+    padding: 3px 12px;
+    font-size: 0.9em;
+    line-height: 1.6;
+}
+
+.glance {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin: 20px 0;
+    clear: both;
+}
+.glance > div,
+.card {
+    border: 1px solid #eee;
+    border-left: 4px solid $accent;
+    border-radius: 4px;
+    padding: 10px 14px;
+    background: #fafafa;
+}
+.glance strong {
+    display: block;
+    color: #888;
+    font-size: 0.8em;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+.card {
+    margin: 15px 0;
+}
+.card h3 {
+    margin: 0 0 2px 0;
+}
+.card .meta {
+    color: #888;
+    font-size: 0.9em;
+    margin: 0 0 8px 0;
+}
+
+.timeline {
+    border-left: 2px solid #eee;
+    margin: 15px 0 15px 6px;
+    padding-left: 20px;
+}
+.timeline > div {
+    position: relative;
+    margin-bottom: 18px;
+}
+.timeline > div:before {
+    content: "";
+    position: absolute;
+    left: -27px;
+    top: 7px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: $accent;
+}
+.timeline .when {
+    color: #888;
+    font-size: 0.85em;
+}
+.timeline p {
+    margin: 2px 0;
+}
+
+details {
+    margin: 10px 0 20px 0;
+}
+details summary {
+    cursor: pointer;
+    color: $accent;
+}
