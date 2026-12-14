@@ -8,15 +8,26 @@ What I've been up to outside the day-to-day research: conferences, dance, and ot
 
 ---
 
+## Passed my PhD viva!
+
+<p class="post-date">11 December 2026</p>
+
+On 11 December I passed my PhD viva at Queen Mary University of London, defending my thesis, *Inferring Demographic and Transmission Dynamics from Genomic Sequences*. A huge thank you to my supervisors and to everyone who supported me over the last four years.
+
+---
+
 ## Made Different: on the side of a bus
 
 <p class="post-date">Late November 2026</p>
 
 I was one of the faces of **Made Different**, a Queen Mary University of London campaign celebrating the diversity of the people who make up the Queen Mary community. The campaign has been running on bus stops and on the sides of buses.
 
-<figure class="post-figure">
-  <img src="/images/updates/made-different-bus-stop.jpg" alt="Queen Mary University of London advert at a London bus stop featuring Janeesh, with the line 'Join a Top 20 UK University'">
-  <figcaption>Spotted at a bus stop in London.</figcaption>
+<figure class="post-figure photo-pair">
+  <div>
+    <img src="/images/updates/made-different-bus-stop.jpg" alt="Queen Mary University of London advert at a London bus stop featuring Janeesh, with the line 'Join a Top 20 UK University'">
+    <img src="/images/updates/made-different-bus.jpg" alt="Made Different advert on the side of a red London double-decker bus, featuring Janeesh">
+  </div>
+  <figcaption>Spotted at a bus stop and on the side of a bus in London.</figcaption>
 </figure>
 
 ---
