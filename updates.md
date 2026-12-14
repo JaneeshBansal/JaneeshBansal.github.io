@@ -52,13 +52,13 @@ I'm one of the faces of **Made Different**, a Queen Mary University of London ca
 <div class="post" id="plasmogen26" data-tags="academia" markdown="1">
 {% include post-header.html date="6 November 2026" %}
 
-Today I hosted **Plasmogen26**, a small, close-knit symposium at the Linnean Society of London. Around 20 researchers from population genetics and malaria research came together to connect the two communities and spark conversation across them. 🦟🧬
+Today I hosted **PlasmoGen26**, a small, close-knit symposium at the Linnean Society of London. Around 20 researchers from population genetics and malaria research came together to connect the two communities and spark conversation across them. 🦟🧬
 
 <figure class="post-figure">
-  <img src="/images/updates/plasmogen26-talk.jpg" alt="Janeesh presenting research to the audience at Plasmogen26 in a portrait-lined room at the Linnean Society">
+  <img src="/images/updates/plasmogen26-talk.jpg" alt="Janeesh presenting research to the audience at PlasmoGen26 in a portrait-lined room at the Linnean Society">
 </figure>
 
-{% include post-actions.html id="plasmogen26" title="Plasmogen26" %}
+{% include post-actions.html id="plasmogen26" title="PlasmoGen26" %}
 </div>
 
 <div class="post" id="bhangra-beatdown-2026" data-tags="dance" markdown="1">

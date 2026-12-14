@@ -92,7 +92,7 @@ AI in Biosciences | Cytoscape and SearchGUI
 
 ## Talks and Conferences
 
-* **Plasmogen26**, Linnean Society of London, November 2026 — Organiser and speaker
+* **PlasmoGen26**, Linnean Society of London, November 2026 — Organiser and speaker
 * **CEE Symposium**, LSHTM, September 2025 — Invited speaker
 * **Third Year Symposium**, Queen Mary University of London, May 2025 — Best Talk
 
@@ -116,7 +116,7 @@ AI in Biosciences | Cytoscape and SearchGUI
 
 ## Outreach & Public Engagement
 
-* **Genetics Society Symposium Grant (£2,000)** — Funded Plasmogen26, a symposium I organised in November 2026 bringing together malaria researchers and population geneticists ([see Updates](/updates/)).
+* **Genetics Society Symposium Grant (£2,000)** — Funded PlasmoGen26, a symposium I organised in November 2026 bringing together malaria researchers and population geneticists ([see Updates](/updates/)).
 * **QMUL "Made Different" campaign** — Featured on bus and bus stop adverts across London ([see Updates](/updates/)).
 * **Mitosis Magazine** — Featured and interviewed on their YouTube channel about PhD applications and being a woman in STEM.
 * **QMUL PhD Spotlight** — Featured in the university newspaper discussing my thesis and life at QMUL.
