@@ -305,3 +305,194 @@ details summary {
     margin-left: auto;
     margin-right: auto;
 }
+
+/*
+ * Updates as a social-style feed
+ */
+
+.feed {
+    max-width: 560px;
+    margin: 0 auto;
+}
+
+/* Profile header: banner, overlapping photo, bio, tabs */
+.profile {
+    border: 1px solid #e6e6e6;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 16px;
+}
+.profile-banner {
+    height: 130px;
+    background:
+        radial-gradient(circle at 20% 30%, rgba(255, 255, 255, 0.25) 0, transparent 40%),
+        radial-gradient(circle at 80% 70%, rgba(255, 200, 120, 0.35) 0, transparent 45%),
+        linear-gradient(120deg, $accent, #6a1b9a);
+}
+.content .profile-avatar {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #fff;
+    margin: -50px 0 0 16px;
+    position: relative;
+    display: block;
+}
+.profile-info {
+    padding: 4px 16px 8px 16px;
+}
+.profile-name {
+    font-weight: bold;
+    font-size: 1.3em;
+}
+.profile-info p {
+    margin: 6px 0;
+    font-size: 0.92em;
+}
+.profile-meta {
+    color: #777;
+}
+.feed-tabs {
+    display: flex;
+    border-top: 1px solid #eee;
+}
+.feed-tabs button {
+    flex: 1;
+    background: none;
+    border: 0;
+    border-bottom: 3px solid transparent;
+    padding: 12px 0;
+    font: inherit;
+    color: #777;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+.feed-tabs button:hover {
+    background: #fbe9f0;
+}
+.feed-tabs button[aria-selected="true"] {
+    color: #222;
+    font-weight: bold;
+    border-bottom-color: $accent;
+}
+
+/* Post cards */
+.post {
+    border: 1px solid #e6e6e6;
+    border-radius: 12px;
+    padding: 14px 16px 6px 16px;
+    margin-bottom: 14px;
+    background: #fff;
+    transition: box-shadow 0.25s, transform 0.25s, opacity 0.6s;
+}
+.post:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    transform: translateY(-2px);
+}
+.feed.js .post {
+    opacity: 0;
+    transform: translateY(16px);
+}
+.feed.js .post.visible {
+    opacity: 1;
+    transform: none;
+}
+.feed.js .post.visible:hover {
+    transform: translateY(-2px);
+}
+.post-head {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 6px;
+}
+.content .post-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+.post-name {
+    font-weight: bold;
+    display: block;
+    line-height: 1.2;
+}
+.post-when {
+    color: #888;
+    font-size: 0.85em;
+}
+.post p {
+    margin: 6px 0;
+}
+.post .post-figure,
+.post .video {
+    margin: 10px 0 4px 0;
+}
+.post .post-figure img {
+    border-radius: 10px;
+}
+.post .post-figure:not(.photo-pair) img {
+    max-height: 420px;
+    object-fit: cover;
+    object-position: center 70%;
+}
+
+/* Action bar */
+.post-actions {
+    display: flex;
+    justify-content: space-between;
+    max-width: 360px;
+    margin-top: 8px;
+    padding-top: 4px;
+}
+.act {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: none;
+    border: 0;
+    padding: 6px 8px;
+    border-radius: 999px;
+    font: inherit;
+    font-size: 0.85em;
+    color: #777;
+    cursor: pointer;
+    transition: color 0.2s, background 0.2s;
+}
+.content a.act:hover {
+    text-decoration: none;
+}
+.act svg {
+    width: 18px;
+    height: 18px;
+}
+.act:hover {
+    color: $accent;
+    background: #fbe9f0;
+}
+.act-like.liked {
+    color: $accent;
+}
+.act-like.liked svg path {
+    fill: currentColor;
+}
+.act-like.pop svg {
+    animation: heart-pop 0.4s ease;
+}
+@keyframes heart-pop {
+    0% { transform: scale(1); }
+    40% { transform: scale(1.4); }
+    100% { transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .post, .feed.js .post, .feed.js .post.visible, .post:hover {
+        transition: none;
+        transform: none;
+    }
+    .act-like.pop svg {
+        animation: none;
+    }
+}
